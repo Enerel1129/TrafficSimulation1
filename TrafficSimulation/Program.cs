@@ -1,5 +1,5 @@
 ﻿using TrafficSimulation.Simulation;
-
+using TrafficSimulation.Tests;
 namespace TrafficSimulation
 {
     internal class Program
@@ -45,6 +45,7 @@ namespace TrafficSimulation
                 Console.WriteLine("3. Statistics");
                 Console.WriteLine("4. Restart");
                 Console.WriteLine("5. Exit");
+                Console.WriteLine("6. Run Tests");
 
                 Console.Write("Choice : ");
 
@@ -90,6 +91,16 @@ namespace TrafficSimulation
                     case "5":
 
                         running = false;
+                        break;
+                        
+                    case "6":
+
+                        QueueTests.Run();
+
+                        HeapTests.Run();
+
+                        HashTableTests.Run();
+
                         break;
                 }
             }
